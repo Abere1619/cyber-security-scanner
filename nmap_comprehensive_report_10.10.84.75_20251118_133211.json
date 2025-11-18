@@ -1,0 +1,19 @@
+{
+  "security_assessment_report": {
+    "generated_at": "2025-11-18T13:32:11.892312",
+    "target": "10.10.84.75",
+    "scan_duration": "multiple_phases",
+    "executive_summary": {
+      "overall_threat_level": "LOW",
+      "total_findings": 0,
+      "high_risk_findings": 0,
+      "recommendations_priority": "LOW"
+    },
+    "detailed_findings": [],
+    "scan_statistics": {},
+    "recommendations": [],
+    "scan_phases_executed": [
+      "quick_scan"
+    ]
+  }
+}

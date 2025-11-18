@@ -1,0 +1,28 @@
+{
+  "security_assessment_report": {
+    "generated_at": "2025-11-18T14:09:44.559764",
+    "target": "10.10.84.75",
+    "scan_duration": "multiple_phases",
+    "executive_summary": {
+      "overall_threat_level": "VERY_LOW",
+      "total_findings": 0,
+      "high_risk_findings": 0,
+      "recommendations_priority": "LOW"
+    },
+    "detailed_findings": [],
+    "scan_statistics": {
+      "total_open_ports": 0,
+      "unique_services": 0
+    },
+    "recommendations": [],
+    "scan_phases_executed": [
+      "host_discovery",
+      "tcp_scan",
+      "udp_scan",
+      "service_detection",
+      "os_detection",
+      "vulnerability_scan",
+      "nse_scan"
+    ]
+  }
+}

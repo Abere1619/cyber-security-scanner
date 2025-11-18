@@ -1,0 +1,27 @@
+{
+  "security_assessment_report": {
+    "generated_at": "2025-11-18T11:30:33.491753",
+    "target": "10.10.84.75",
+    "scan_duration": "multiple_phases",
+    "executive_summary": {
+      "overall_threat_level": "LOW",
+      "total_findings": 1,
+      "high_risk_findings": 0,
+      "recommendations_priority": "LOW"
+    },
+    "detailed_findings": [
+      {
+        "type": "HOST_DISCOVERED",
+        "risk": "LOW",
+        "description": "Host 10.10.84.75 is up",
+        "details": "Host responded to scan",
+        "host": "10.10.84.75"
+      }
+    ],
+    "scan_statistics": {},
+    "recommendations": [],
+    "scan_phases_executed": [
+      "quick_scan"
+    ]
+  }
+}
